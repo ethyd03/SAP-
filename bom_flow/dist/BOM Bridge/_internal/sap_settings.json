@@ -1,0 +1,10 @@
+{
+  "service_layer_url": "https://192.168.9.3:50000/b1s/v2",
+  "company_db": "TEST_ROTEX12062026",
+  "username": "manager",
+  "password": "4321",
+  "warehouse_code": "RA-STORE",
+  "verify_ssl": false,
+  "timeout_seconds": 30,
+  "change_log_file": ""
+}
